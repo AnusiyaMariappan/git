@@ -2,4 +2,3 @@
 this is course git
 
 # this is change a new tings
-# hi this is a bugs
